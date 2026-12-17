@@ -4,9 +4,9 @@ hmTitle:"How do I view my organisation\'s projects",
 hmDescription:"Enter topic text here.",
 hmPrevLink:"",
 hmNextLink:"",
-hmParentLink:"devmanfunctions.html",
+hmParentLink:"devmanfeatures.html",
 hmBreadCrumbs:"",
-hmTitlePath:"DevMan functions > Workflow",
+hmTitlePath:"DevMan features > Workflow",
 hmHeader:"",
 hmBody:"<p class=\"p_Normal\">Enter topic text here.<\/p>\n\r"
 })

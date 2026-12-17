@@ -2,7 +2,7 @@ hmLoadTopic({
 hmKeywords:"",
 hmTitle:"Fundraising",
 hmDescription:"Overview  Champion your worthy cause by using DevMan\'s intuitive fundraising and CRM solution. Automate routine activities, improve your reporting to stakeholders and foster tea",
-hmPrevLink:"project.html",
+hmPrevLink:"yearendrollover.html",
 hmNextLink:"donorprofile.html",
 hmParentLink:"devmansolutions.html",
 hmBreadCrumbs:"<a href=\"devmansolutions.html\">DevMan solutions<\/a>",

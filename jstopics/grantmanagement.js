@@ -2,7 +2,7 @@ hmLoadTopic({
 hmKeywords:"",
 hmTitle:"Grant management",
 hmDescription:"Overview  Use this module for end-to-end management of your entire grantmaking cycle. Reduce data capture through use of customised online forms, enhance team collaboration on y",
-hmPrevLink:"yearendrollover.html",
+hmPrevLink:"contract.html",
 hmNextLink:"project.html",
 hmParentLink:"devmansolutions.html",
 hmBreadCrumbs:"<a href=\"devmansolutions.html\">DevMan solutions<\/a>",

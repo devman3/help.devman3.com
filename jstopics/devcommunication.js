@@ -2,7 +2,7 @@ hmLoadTopic({
 hmKeywords:"",
 hmTitle:"Communication",
 hmDescription:"Overview  Engage and build rapport with your audience via email and SMS channels. Take advantage of workflow automation to expand communication touchpoints efficiently.  Topic",
-hmPrevLink:"devmanfeatures.html",
+hmPrevLink:"applicantsupport.html",
 hmNextLink:"subscription.html",
 hmParentLink:"devmanfeatures.html",
 hmBreadCrumbs:"<a href=\"devmanfeatures.html\">DevMan features<\/a>",

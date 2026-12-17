@@ -2,7 +2,7 @@ hmLoadTopic({
 hmKeywords:"",
 hmTitle:"Bursary management",
 hmDescription:"Overview  DevHelp for bursary management can guide you to a successful intake year. Empower yourself and your team to learn the system inside out, creating a streamlined and pro",
-hmPrevLink:"devmansolutions.html",
+hmPrevLink:"alumniengagement.html",
 hmNextLink:"bursaryprofile.html",
 hmParentLink:"devmansolutions.html",
 hmBreadCrumbs:"<a href=\"devmansolutions.html\">DevMan solutions<\/a>",
