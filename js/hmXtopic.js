@@ -6,7 +6,7 @@ hmProjectInfo = {
 	copyright: "© 2026 IS Kidz Africa Pty Ltd",
 	summary: "Proud authors of DevMan bursary, fundraising and grant making web application",
 	version: "1.0.0",
-	date: "Thursday, 10 December 2026",
+	date: "Friday, 18 December 2026",
 	language: "en-za",
 	mainfile: "index.html"
 	}
